@@ -129,7 +129,6 @@ body {
   font-weight: 500;
 }
 
-/* Giá và mã hàng */
 .price-box {
   display: flex;
   align-items: baseline;
@@ -151,7 +150,6 @@ body {
   color: #adb5bd;
 }
 
-/* Mô tả sản phẩm */
 .description {
   font-size: 0.95rem;
   line-height: 1.6;
@@ -159,7 +157,6 @@ body {
   margin-bottom: 25px;
 }
 
-/* Nút bấm hành động */
 .action-buttons {
   margin-bottom: 30px;
 }
@@ -194,7 +191,6 @@ body {
   gap: 30px;
 }
 
-/* Bảng thông số kỹ thuật gọn gàng */
 .parameter {
   width: 50%;
 }
@@ -239,7 +235,6 @@ body {
   width: 50%;
 }
 
-/* Khối đánh giá (Reviews) */
 .reviews-section h3 {
   font-size: 1.1rem;
   margin-bottom: 15px;
@@ -280,24 +275,4 @@ body {
 .review-date {
   font-size: 0.75rem;
   color: #101010;
-}
-
-/* Responsive cho thiết bị di động (màn hình nhỏ hơn 768px) */
-@media (max-width: 768px) {
-  body {
-    padding: 10px;
-  }
-  .product-container {
-    flex-direction: column; /* Chuyển từ hàng ngang thành hàng dọc */
-  }
-  .product-image-section {
-    min-height: 300px;
-    padding: 20px;
-  }
-  .product-info-section {
-    padding: 24px;
-  }
-  .product-title {
-    font-size: 1.6rem;
-  }
 }

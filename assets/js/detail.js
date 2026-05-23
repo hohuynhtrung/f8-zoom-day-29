@@ -91,7 +91,7 @@ async function fetchProductDetail() {
             </div>
             <div class="spec-row">
               <span class="spec-label">Minimum purchase:</span>
-              <span class="spec-value">${escapeHTML(data.minimumOrderQuantity)} products</span>
+              <span class="spec-value">${data.minimumOrderQuantity} products</span>
             </div>
           </div>
         </div>

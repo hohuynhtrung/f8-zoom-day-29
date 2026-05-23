@@ -73,7 +73,6 @@ body {
   z-index: 10;
 }
 
-/* Khung chứa ảnh */
 .product-image {
   width: 100%;
   height: 260px;
@@ -85,12 +84,10 @@ body {
   transition: transform 0.3s ease;
 }
 
-/* Zoom nhẹ ảnh khi hover */
 .product-card:hover .product-image {
   transform: scale(1.05);
 }
 
-/* Phần thông tin chữ bên dưới */
 .product-info {
   display: flex;
   flex-direction: column;
@@ -148,7 +145,6 @@ body {
   margin-bottom: 2px;
 }
 
-/* Nút bấm Add to cart */
 .add-to-cart-btn {
   width: 100%;
   background-color: #222222;
