@@ -16,7 +16,7 @@ async function fetchProductDetail() {
     const response = await fetch(`${API_URL}${productId}`);
 
     if (!response.ok) {
-      console.error(`Connection error: ${response.status}`);
+      throw new Error(`Connection error: ${response.status}`);
     }
 
     const data = await response.json();

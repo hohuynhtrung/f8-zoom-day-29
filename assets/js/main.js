@@ -1,12 +1,12 @@
 const API_URL = "https://dummyjson.com/products";
 const productList = document.getElementById("product-list");
 
-async function fecthProducts() {
+async function fetchProducts() {
   try {
     const response = await fetch(API_URL);
 
     if (!response.ok) {
-      console.log(`Connection error: ${response.status}`);
+      throw new Error(`Connection error: ${response.status}`);
     }
 
     const data = await response.json();
@@ -63,4 +63,4 @@ async function fecthProducts() {
   }
 }
 
-document.addEventListener("DOMContentLoaded", fecthProducts);
+document.addEventListener("DOMContentLoaded", fetchProducts);
